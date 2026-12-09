@@ -714,7 +714,7 @@ Ustanovenie § 30j je jadrom úpravy **odkladu splácania úverov podnikateľov*
 
 **Odseky 17 až 19** obsahujú informáciu o poistení, trvanie odkladu do uplynutia jeho obdobia a prechod z dobrovoľných odkladov (obdoba § 30c ods. 1 a § 30g ods. 7 a 8).
 
-Príklad: Živnostník so splátkovým úverom v nebankovej spoločnosti požiada o odklad splátok istiny (úroky bude naďalej platiť). Veriteľ mu povolí odklad na tri mesiace; ak pred jeho uplynutím oznámi záujem, odklad sa predĺži o ďalšie tri mesiace.
+Príklad: Živnostník so splátkovým úverom v nebankovej spoločnosti požiada o odklad splácania úveru. Veriteľ mu povolí odklad na tri mesiace; ak pred jeho uplynutím oznámi záujem, odklad sa predĺži o ďalšie tri mesiace.
 
 ### § 30k — Informačné povinnosti veriteľa
 
